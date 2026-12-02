@@ -1,15 +1,15 @@
-Hi, I'm Yi-Ting (Stuart) Chen 👋
+# Hi, I'm Yi-Ting (Stuart) Chen 👋
 
-Frontend-leaning junior software engineer focused on JavaScript, React, and TypeScript.
+Frontend-leaning Junior Software Engineer focused on JavaScript, React, and TypeScript.
 
-I build small, explainable frontend projects that emphasize state modeling, predictable data flow, responsibility separation, and maintainable UI architecture.
+I build small, explainable software with an emphasis on clear state ownership, predictable data flow, component responsibility, and maintainable architecture.
 
-- 🔭 Currently building: frontend reasoning projects with React and TypeScript
-- 🌱 Currently improving: React, TypeScript, Next.js, and AI-assisted engineering workflow
-- 🧠 Interested in: state-driven UI, derived state, clear data flow, and component architecture
-- ✅ Built with: JavaScript, HTML, CSS, React, TypeScript, Vite
-- 🧪 Recent project: Frontend Reasoning Lab — a tiny proof project for state-driven UI and AI-assisted workflow
-- 👨‍💻 Portfolio: https://stuartchendev.github.io/
-- 💬 Ask me about: JavaScript, React state design, derived state, MVC refactoring, and frontend reasoning
-- 📫 Contact: stuartchen.dev@gmail.com
-- 🌍 Based in Taiwan, open to remote opportunities
+- 🔭 **Currently building:** Penguin CLI — a local-first CLI tool for working with local AI models
+- 🧠 **Engineering interests:** State-driven UI, data modeling, responsibility boundaries, and system design
+- 🛠️ **Tech stack:** JavaScript, TypeScript, React, HTML, CSS, and Vite
+- 🧪 **Featured project:** [Frontend Reasoning Lab](https://github.com/stuartchendev/frontend-reasoning-lab) — exploring state-driven UI, data flow, and AI-assisted engineering workflows
+- 👨‍💻 **Portfolio:** [stuartchendev.github.io](https://stuartchendev.github.io/)
+- 📫 **Contact:** [stuartchen.dev@gmail.com](mailto:stuartchen.dev@gmail.com)
+- 🌍 **Based in Taiwan**, open to job opportunities and collaborations, including remote opportunities.
+
+I use AI-assisted tools to support planning, implementation, and review while keeping architectural decisions and verification under my own responsibility.
